@@ -1,0 +1,9 @@
+title: How to Buy a Villa in Phuket as a Foreigner
+description: Free 2026 guide to buying a villa in Phuket, Thailand. Leasehold, taxes, due diligence and areas. By Phuket Prestige.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-optional-front-matter
